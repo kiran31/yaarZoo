@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Post options"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="#111111" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:background="#E0E0E0" />
+
+    <TextView
+        android:id="@+id/optViewPost"
+        style="@style/YaarzooBottomSheetItem"
+        android:text="View post" />
+
+    <TextView
+        android:id="@+id/optCopyLink"
+        style="@style/YaarzooBottomSheetItem"
+        android:text="Copy link" />
+
+    <TextView
+        android:id="@+id/optSavePost"
+        style="@style/YaarzooBottomSheetItem"
+        android:text="Save post" />
+
+    <TextView
+        android:id="@+id/optReportPost"
+        style="@style/YaarzooBottomSheetItem"
+        android:text="Report post" />
+
+    <TextView
+        android:id="@+id/optCancel"
+        style="@style/YaarzooBottomSheetItem"
+        android:text="Cancel"
+        android:textColor="#D32F2F" />
+</LinearLayout>

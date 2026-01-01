@@ -1,0 +1,44 @@
+{
+  "api_status": 200,
+  "data": [
+    {
+      "id": "1",
+      "postText": "Hello Yaarzoo! This is my first post 🚀",
+      "publisher": {
+        "username": "kiran",
+        "avatar": "https://i.pravatar.cc/300"
+      },
+      "postFileThumb": "https://picsum.photos/400/300",
+      "reaction": {
+        "count": 56
+      },
+      "postComments": "3"
+    },
+    {
+      "id": "2",
+      "postText": "Enjoying Sunday vibes 🌴",
+      "publisher": {
+        "username": "mohit",
+        "avatar": "https://i.pravatar.cc/301"
+      },
+      "postFileThumb": "https://picsum.photos/400/303",
+      "reaction": {
+        "count": 134
+      },
+      "postComments": "12"
+    },
+    {
+      "id": "3",
+      "postText": "New dance reel 💃🔥",
+      "publisher": {
+        "username": "Priya",
+        "avatar": "https://i.pravatar.cc/302"
+      },
+      "postFileThumb": "https://picsum.photos/400/302",
+      "reaction": {
+        "count": 78
+      },
+      "postComments": "9"
+    }
+  ]
+}

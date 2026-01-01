@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"
+    android:gravity="center_vertical"
+    android:background="@android:color/white"
+    android:elevation="6dp">
+
+    <ImageView
+        android:id="@+id/ivLogo"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="Yaarzoo" />
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="0dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/search_bg"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:hint="Advanced search on Yaarzoo"
+        android:maxLines="1"
+        android:singleLine="true"
+        android:textColor="#111111"
+        android:textColorHint="#888888" />
+
+    <ImageView
+        android:id="@+id/ivNightMode"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:layout_marginStart="10dp"
+        android:src="@drawable/ic_night"
+        android:contentDescription="Night mode" />
+</LinearLayout>
